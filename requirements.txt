@@ -1,0 +1,11 @@
+# Core (baseline model, summarizer, app) - light install, no GPU needed
+numpy
+pandas
+scikit-learn
+joblib
+matplotlib
+lime
+streamlit>=1.33
+requests
+trafilatura
+kagglehub
